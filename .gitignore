@@ -1,0 +1,5 @@
+node_modules
+anthropic.env
+.env
+.next/
+prisma/dev.db
